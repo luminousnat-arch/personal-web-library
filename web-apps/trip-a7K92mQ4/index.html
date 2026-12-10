@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f6f4">
+<title>XPENG Road Trip | Bangkok → Chiang Mai</title>
+<style>
+:root{--ink:#202824;--muted:#69736d;--line:#e1e6e1;--paper:#f5f7f4;--card:#fff;--green:#247b58;--green-bg:#eaf4ee;--amber:#a36a18;--amber-bg:#fff4df;--red:#b64b45;--red-bg:#fff0ee;--blue:#315f80;--blue-bg:#edf4f8;--shadow:0 8px 26px rgba(27,45,34,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Noto Sans Thai",Tahoma,Arial,sans-serif;line-height:1.55}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1020px;margin:auto;padding:28px 20px 56px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.hero{margin:18px 0 20px;padding:30px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}.eyebrow{font-size:12px;color:var(--green);font-weight:700;letter-spacing:.1em}.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.15;margin:10px 0 8px;letter-spacing:-.035em}.hero p{margin:0;color:var(--muted);max-width:700px}.hero-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:25px}.metric{padding:13px 14px;background:#f7f9f7;border:1px solid var(--line);border-radius:13px}.metric small{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:18px;margin-top:3px}.section{margin-top:26px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}.section h2{font-size:20px;margin:0;letter-spacing:-.02em}.sub{font-size:12px;color:var(--muted);margin:4px 0 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:var(--shadow)}.stop-no{font-size:11px;color:var(--green);font-weight:800;letter-spacing:.08em}.card h3{font-size:18px;margin:5px 0 3px}.loc{font-size:12px;color:var(--muted)}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tag{font-size:11px;padding:4px 8px;border-radius:20px;background:#f0f3f0;color:#48534c;border:1px solid #e5eae5}.facts{font-size:13px;color:#455149;margin:10px 0 14px}.actions{display:flex;flex-wrap:wrap;gap:8px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;border-radius:10px;font-size:12px;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink)}.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.routebar{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.routebar .node{font-size:13px;font-weight:700}.arrow{color:#9aa59d}.notice{padding:14px 16px;border-radius:13px;background:var(--blue-bg);border:1px solid #dce8ef;color:#36566c;font-size:13px}.notice.warn{background:var(--amber-bg);border-color:#f2dfb8;color:#765018}.notice.danger{background:var(--red-bg);border-color:#f3d4d0;color:#813c37}.calculator{display:grid;grid-template-columns:280px 1fr;gap:14px}.controls label{font-size:12px;font-weight:700;display:block;margin:0 0 6px}.controls input{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}.field{margin-bottom:13px}.range-row{display:flex;justify-content:space-between;align-items:center}.range-row output{font-size:20px;font-weight:800;color:var(--green)}input[type=range]{padding:0;accent-color:var(--green)}.results{display:grid;gap:9px}.leg{padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}.legtop{display:flex;justify-content:space-between;gap:10px;align-items:center}.legtitle{font-size:13px;font-weight:800}.soc{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}.bar{height:9px;border-radius:20px;background:#edf0ed;overflow:hidden;margin-top:9px}.fill{height:100%;border-radius:20px;background:var(--green);width:0}.leg small{color:var(--muted);font-size:11px}.status{font-size:11px;font-weight:700;margin-top:5px}.ok{color:var(--green)}.warntext{color:var(--amber)}.bad{color:var(--red)}.backup-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.backup{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px}.backup h3{font-size:15px;margin:0 0 3px}.backup p{font-size:12px;color:var(--muted);margin:5px 0 12px}.backup .actions .btn{font-size:11px}.steps{padding-left:20px;margin:10px 0 0}.steps li{margin:7px 0;font-size:13px}.foot{margin-top:28px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:11px}.source-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}.pill{display:inline-block;padding:5px 9px;border-radius:30px;background:var(--green-bg);color:var(--green);font-size:11px;font-weight:700}.pluscode{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:9px 0 12px;padding:8px 10px;border:1px dashed #cbd8cf;border-radius:10px;background:#f8fbf8;font-size:12px}.pluscode strong{font-variant-numeric:tabular-nums;letter-spacing:.04em}.pluscode a{font-weight:700}.route-step{display:flex;flex-direction:column;gap:3px;min-width:130px}.route-step small{font-size:10px;color:var(--muted)}.route-step a{font-size:11px;font-weight:700}.route-step .node{font-size:13px}.route-sep{color:#9aa59d;font-size:18px}.micro-note{font-size:11px;color:var(--muted);margin-top:8px}
+@media(max-width:720px){.wrap{padding:16px 13px 38px}.hero{padding:22px 18px}.hero-grid{grid-template-columns:repeat(2,1fr)}.grid,.backup-list,.calculator{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.card{padding:16px}}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero,.card{box-shadow:none}.btn{display:none}.section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topline"><span>XPENG L03 Standard · Road Trip Planner</span><span>THAILAND / 2026</span></div>
+  <header class="hero">
+    <div class="eyebrow">FRIDAY · 04 DECEMBER 2026 · DEPARTURE 12:00</div>
+    <h1>Bangkok <span style="color:#8b9990">→</span> Chiang Mai</h1>
+    <p>แผนเดินทางด้วย XPENG L03 Standard ตั้งเป้าชาร์จ DC 2 ครั้ง และเก็บแบตเตอรี่ขั้นต่ำ 25% เป็น Emergency Reserve พร้อมสถานีสำรองเผื่อแผนเปลี่ยน</p>
+    <div class="hero-grid">
+      <div class="metric"><small>รถ / แบตเตอรี่</small><strong>L03 · 58.2 kWh*</strong></div>
+      <div class="metric"><small>เริ่มต้น</small><strong>100% SOC</strong></div>
+      <div class="metric"><small>DC charging</small><strong>2 planned stops</strong></div>
+      <div class="metric"><small>Reserve floor</small><strong>25% SOC</strong></div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="section-head"><div><h2>เส้นทางหลัก</h2><p class="sub">Beat Sukhumvit 93 → Khlong Khlung → Thoen → Chiang Mai Land</p></div><span class="pill">MAIN PLAN · 2 STOPS</span></div>
+    <div class="routebar">
+      <div class="route-step"><span class="node">START · Beat Sukhumvit 93</span><small>ออก 12:00 · SOC 100%</small><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Beat%20Sukhumvit%2093%2C%20Bangkok%2C%20Thailand&destination=16.1904014%2C99.7111647&travelmode=driving">นำทางไป Stop 1 ↗</a></div>
+      <span class="route-sep">→</span>
+      <div class="route-step"><span class="node">STOP 1 · Khlong Khlung</span><small>ชาร์จ DC กลับ 80%</small><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=16.1904014%2C99.7111647&destination=17.57892%2C99.21065&travelmode=driving">นำทางไป Stop 2 ↗</a></div>
+      <span class="route-sep">→</span>
+      <div class="route-step"><span class="node">STOP 2 · Thoen Napha</span><small>ชาร์จ DC กลับ 80%</small><a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=17.57892%2C99.21065&destination=Chiang%20Mai%20Land%2C%20Chiang%20Mai%2C%20Thailand&travelmode=driving">นำทางไปปลายทาง ↗</a></div>
+      <span class="route-sep">→</span>
+      <div class="route-step"><span class="node">DESTINATION</span><small>หมู่บ้านเชียงใหม่แลนด์</small><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chiang%20Mai%20Land%2C%20Chiang%20Mai%2C%20Thailand">เปิดตำแหน่ง ↗</a></div>
+      <a class="btn primary" style="margin-left:auto" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Beat%20Sukhumvit%2093%2C%20Bangkok%2C%20Thailand&destination=Chiang%20Mai%20Land%2C%20Chiang%20Mai%2C%20Thailand&waypoints=16.1904014%2C99.7111647%7C17.57892%2C99.21065&travelmode=driving">เปิดเส้นทางรวม ↗</a>
+    </div>
+    <p class="micro-note">ลิงก์แต่ละช่วงเปิด Google Maps แยกเป็น Start → Stop 1 → Stop 2 → Destination ส่วนลิงก์เส้นทางรวมใช้ Stop 1 และ Stop 2 เป็นจุดแวะตามลำดับ</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>จุดชาร์จหลัก</h2><p class="sub">ทั้งสองแห่งมี CCS2, ห้องน้ำ และร้านค้า/ของกินตามข้อมูลสถานีที่ค้นพบ</p></div></div>
+    <div class="grid">
+      <article class="card">
+        <div class="stop-no">DC STOP 01 · FIRST CHARGE</div>
+        <h3>Bangchak คลองขลุง</h3><div class="loc">อ.คลองขลุง จ.กำแพงเพชร</div>
+        <div class="tags"><span class="tag">SPARK EV</span><span class="tag">CCS2 · 180 kW</span><span class="tag">2 plugs</span><span class="tag">24 hours</span></div>
+        <div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=5PR6%2B6C9%2C%20Thailand"><strong>5PR6+6C9</strong></a><span>· แตะเพื่อเปิดตำแหน่ง</span></div><div class="facts">มีห้องน้ำ · ร้านค้า/ของชำ · EV parking<br>เป้าหมาย: แวะเมื่อถึง แล้วชาร์จกลับประมาณ 80%</div>
+        <div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=16.1904014%2C99.7111647&travelmode=driving">นำทาง Google Maps ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/1073413">ข้อมูล PlugShare ↗</a><a class="btn" target="_blank" rel="noopener" href="https://sparkev.co/">SPARK EV ↗</a></div>
+      </article>
+      <article class="card">
+        <div class="stop-no">DC STOP 02 · SECOND CHARGE</div>
+        <h3>Bangchak Thoen Napha</h3><div class="loc">ต.เถินบุรี อ.เถิน จ.ลำปาง</div>
+        <div class="tags"><span class="tag">SPARK EV</span><span class="tag">CCS2 · 240 kW site</span><span class="tag">4 plugs / 2 stations</span><span class="tag">24 hours</span></div>
+        <div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=7M9XH6H6%2BH7"><strong>7M9XH6H6+H7</strong></a><span>· แตะเพื่อเปิดตำแหน่ง</span></div><div class="facts">มีห้องน้ำ · ร้านค้า/ของชำ · EV parking<br>240 kW คือกำลังสูงสุดของสถานี ไม่ใช่กำลังที่รถจะรับได้ตลอดเวลา<br>เป้าหมาย: ชาร์จกลับประมาณ 80%</div>
+        <div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=17.57892%2C99.21065&travelmode=driving">นำทาง Google Maps ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/1257592">ข้อมูล PlugShare ↗</a><a class="btn" target="_blank" rel="noopener" href="https://sparkev.co/">SPARK EV ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>สถานีสำรองระหว่าง Stop 1 → Stop 2</h2><p class="sub">กลุ่มสถานีในตัวเมืองตาก เผื่อ Stop 1 ใช้ไม่ได้หรือ SOC ระหว่างทางต่ำกว่าคาด · ไม่ใช่จุดชาร์จที่ต้องแวะตามแผนหลัก</p></div><span class="pill">MID-ROUTE BACKUP</span></div>
+    <div class="grid">
+      <article class="card">
+        <div class="stop-no">BACKUP · TAK CITY</div>
+        <h3>BCP – Wieng Tak Station Plus</h3><div class="loc">ต.หนองบัวใต้ อ.เมืองตาก จ.ตาก</div>
+        <div class="tags"><span class="tag">SPARK EV</span><span class="tag">CCS2 · 240 kW</span><span class="tag">4 plugs</span></div>
+        <div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=7M8XR4GG%2BCF"><strong>7M8XR4GG+CF</strong></a><span>· แตะเพื่อเปิดตำแหน่ง</span></div>
+        <div class="facts">สถานี SPARK EV · 4 หัว DC ตามข้อมูลสถานี · อยู่ในกลุ่มตัวเลือกสำรองช่วงตาก</div>
+        <div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=16.82604%2C99.12614&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://chargethai.com/station/spark-246">รายละเอียดสถานี ↗</a><a class="btn" target="_blank" rel="noopener" href="https://sparkev.co/">SPARK EV ↗</a></div>
+      </article>
+      <article class="card">
+        <div class="stop-no">BACKUP · TAK CITY</div>
+        <h3>BCP – Tak City 2</h3><div class="loc">ต.น้ำรึม อ.เมืองตาก จ.ตาก</div>
+        <div class="tags"><span class="tag">SPARK EV</span><span class="tag">CCS2 · 180 kW</span><span class="tag">2 plugs</span></div>
+        <div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=7M8XV4HH%2BJH"><strong>7M8XV4HH+JH</strong></a><span>· แตะเพื่อเปิดตำแหน่ง</span></div>
+        <div class="facts">สถานี SPARK EV · 2 หัว DC ตามข้อมูลสถานี · เป็นอีกตัวเลือกในเมืองตาก</div>
+        <div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=16.87906%2C99.12898&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://chargethai.com/station/spark-274">รายละเอียดสถานี ↗</a><a class="btn" target="_blank" rel="noopener" href="https://sparkev.co/">SPARK EV ↗</a></div>
+      </article>
+    </div>
+    <div class="notice warn" style="margin-top:12px">หมายเหตุ: สองสถานีนี้อยู่ในโซนเมืองตากและเป็นตัวเลือกสำรองระหว่างช่วง Khlong Khlung → Thoen ไม่ได้แปลว่าทั้งสองแห่งอยู่ตรงทางหลวงพอดีหรือมีหัวว่างแน่นอน ให้ตรวจในแอป SPARK EV ก่อนเบี่ยงเข้าไป</div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>คำนวณ SOC ตามการกินไฟจริง</h2><p class="sub">ปรับค่า consumption และระยะทางแต่ละช่วงได้ทันที · เส้นแดงคือ SOC ต่ำกว่า 25%</p></div><span class="pill">LIVE CALCULATOR</span></div>
+    <div class="calculator">
+      <div class="card controls">
+        <div class="field"><div class="range-row"><label for="cons">Consumption</label><output id="consOut">12.0</output></div><input id="cons" type="range" min="10" max="18" step="0.5" value="12"><small style="color:var(--muted)">kWh / 100 km · ค่าเริ่มต้น 12 ตามที่ผู้ขับรายงาน</small></div>
+        <div class="field"><label for="d1">ระยะช่วง 1 · Bangkok → Khlong Khlung (km)</label><input id="d1" type="number" min="1" max="600" value="330"></div>
+        <div class="field"><label for="d2">ระยะช่วง 2 · Khlong Khlung → Thoen (km)</label><input id="d2" type="number" min="1" max="400" value="190"></div>
+        <div class="field"><label for="d3">ระยะช่วง 3 · Thoen → Chiang Mai Land (km)</label><input id="d3" type="number" min="1" max="400" value="170"></div>
+        <div class="notice">ระยะ 330 / 190 / 170 km เป็นค่าตั้งต้นเพื่อจำลองเท่านั้น กรุณาเปิด Google Maps ตรวจระยะจริงก่อนออกเดินทาง แล้วแก้ตัวเลขให้ตรงกับเส้นทางที่แอปเลือก</div>
+      </div>
+      <div class="card results" id="results" aria-live="polite">
+        <div class="leg"><div class="legtop"><span class="legtitle">ช่วง 1 · เริ่ม 100%</span><span class="soc" id="s1">32.0%</span></div><small id="detail1">330 km · 100% → 32.0%</small><div class="bar"><div class="fill" id="b1"></div></div><div class="status" id="t1"></div></div>
+        <div class="leg"><div class="legtop"><span class="legtitle">ช่วง 2 · ออกจาก DC #1 ที่ 80%</span><span class="soc" id="s2">40.8%</span></div><small id="detail2">190 km · 80% → 40.8%</small><div class="bar"><div class="fill" id="b2"></div></div><div class="status" id="t2"></div></div>
+        <div class="leg"><div class="legtop"><span class="legtitle">ช่วง 3 · ออกจาก DC #2 ที่ 80%</span><span class="soc" id="s3">44.9%</span></div><small id="detail3">170 km · 80% → 44.9%</small><div class="bar"><div class="fill" id="b3"></div></div><div class="status" id="t3"></div></div>
+        <div class="notice" id="overall">ที่ 12 kWh/100 km ตัวเลขจำลองยังอยู่เหนือ Reserve 25% ทั้งสามช่วง</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>สถานีสำรอง / Emergency charging</h2><p class="sub">บันทึกไว้ล่วงหน้า เปิดนำทางได้ทันที ไม่จำเป็นต้องแวะถ้าแผนหลักยังปกติ</p></div><span class="pill">BACKUP LOCATIONS</span></div>
+    <div class="backup-list">
+      <article class="backup"><h3>Bangchak พยุหะคีรี</h3><div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=C4WV%2B6X7"><strong>C4WV+6X7</strong></a></div><p>นครสวรรค์ · SPARK EV · CCS2 180 kW · 2 plugs · 24 ชม. มีห้องน้ำและร้านค้า เหมาะเป็นจุดสำรองก่อนถึงคลองขลุง หาก SOC ลดเร็วกว่าคาด</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=15.4459137%2C100.1445138&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/1183028">PlugShare ↗</a></div></article>
+      <article class="backup"><h3>Bangchak เขาเขียว</h3><div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=J4MJ%2BJ3M"><strong>J4MJ+J3M</strong></a></div><p>อ.เมืองนครสวรรค์ · SPARK EV · CCS2 180 kW · 2 plugs · 24 ชม. มีห้องน้ำ ร้านค้า และอาหาร แต่รีวิวระบุว่าร้านค้าอาจมีจำกัด</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=15.6341730%2C100.1305559&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/1274844">PlugShare ↗</a></div></article>
+      <article class="backup"><h3>PTT Station Thoen (Downhill)</h3><div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=J69M%2BCR9"><strong>J69M+CR9</strong></a></div><p>อ.เถิน จ.ลำปาง · PTT EV Station PluZ · CCS2 120 kW · 2 plugs · 24 ชม. มีห้องน้ำ เหมาะเป็นสถานีสำรองใกล้จุดชาร์จหลักรอบสอง</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=17.6186021%2C99.2341235&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/573147">PlugShare ↗</a><a class="btn" target="_blank" rel="noopener" href="https://evstationpluz.pttor.com/">EV Station PluZ ↗</a></div></article>
+      <article class="backup"><h3>PTT Station เกาะคา ศาลาไชย</h3><div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=7MCX6C46%2BFV"><strong>7MCX6C46+FV</strong></a></div><p>อ.เกาะคา จ.ลำปาง · PTT EV Station PluZ · CCS2 120 kW · 2 plugs · 24 ชม. มีห้องน้ำ ร้านอาหารและร้านค้า เป็นตัวเลือกสำรองบนช่วงสุดท้าย</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=18.2062476%2C99.4122017&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/752403">PlugShare ↗</a></div></article>
+      <article class="backup"><h3>PTT Station ห้างฉัตร</h3><div class="pluscode"><span>Plus Code</span><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=8993%2B4WV"><strong>8993+4WV</strong></a></div><p>อ.ห้างฉัตร จ.ลำปาง · PTT EV Station PluZ · CCS2 120 kW · 2 plugs · 24 ชม. มีห้องน้ำ ร้านอาหารและร้านค้า เหมาะเป็นจุดเติมสำรองก่อนเข้าเชียงใหม่</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=18.3178978%2C99.3548111&travelmode=driving">นำทาง ↗</a><a class="btn" target="_blank" rel="noopener" href="https://www.plugshare.com/location/481308">PlugShare ↗</a></div></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>กติกาหน้างาน</h2><p class="sub">ใช้เป็น checklist ก่อนและระหว่างขับ</p></div></div>
+    <div class="card">
+      <ol class="steps">
+        <li>ก่อนออก 12:00 น. ชาร์จ 100% และเปิดแอป SPARK EV / EV Station PluZ ให้พร้อมใช้งาน</li>
+        <li>เช็กสถานะหัวชาร์จของสถานีหลักและสำรองอีกครั้งก่อนออกเดินทาง และเช็กซ้ำก่อนถึงแต่ละจุด</li>
+        <li>ถ้าระบบนำทางหรือคำนวณ SOC คาดว่าจะถึงสถานีหลักต่ำกว่า 25% ให้เปลี่ยนไปสถานีสำรองที่อยู่ก่อนหน้า อย่าฝืนไปให้ถึงจุดหลัก</li>
+        <li>ชาร์จเป้าหมายประมาณ 80% แต่หากสถานีถัดไปมีเหตุขัดข้องหรือสภาพการใช้ไฟสูงกว่าคาด ให้พิจารณาชาร์จเพิ่มเพื่อรักษา reserve</li>
+        <li>กำลัง 180 / 240 / 120 kW เป็นกำลังสูงสุดของสถานี ไม่ใช่ความเร็วชาร์จคงที่ของรถ เวลา 25–80% ขึ้นกับ SOC อุณหภูมิแบตเตอรี่ และกำลังที่รถรับได้</li>
+      </ol>
+      <div class="notice warn" style="margin-top:14px">สำคัญ: แผน 2 รอบเป็นแผนเป้าหมายภายใต้ค่า consumption และระยะทางที่ใส่ในเครื่องคำนวณ ไม่ใช่การรับประกันว่าจะถึงทุกจุดได้โดยเหลือ 25% เสมอ ให้ใช้ SOC ที่รถแสดงจริงและระยะทางนำทางล่าสุดเป็นตัวตัดสิน</div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <strong>ข้อมูลและข้อจำกัด</strong><br>
+    * ความจุแบตเตอรี่ 58.2 kWh ใช้เป็นค่าฐานจากข้อมูลรุ่น Standard ที่คุยกัน ค่าพลังงานใช้ได้จริงอาจต่างจากตัวเลข nominal. WLTP 444 km ไม่ได้นำมาใช้แทนระยะทางวิ่งจริงบนทางหลวง. Plus Code ของสถานีหลัก/สำรองอ้างอิงรหัสที่แสดงใน PlugShare เมื่อมีข้อมูล และคำนวณจากพิกัดสถานีที่เผยแพร่สำหรับบางจุด; แตะรหัสเพื่อค้นหาใน Google Maps และเทียบหมุดกับชื่อสถานีก่อนออกเดินทาง. สถานะหัวชาร์จ ราคา และเวลาเปิดบริการเปลี่ยนแปลงได้ ควรตรวจสอบในแอปผู้ให้บริการก่อนเดินทาง.
+    <div class="source-list">
+      <a href="https://www.plugshare.com/location/1073413" target="_blank" rel="noopener">Bangchak Khlong Khlung source</a>
+      <a href="https://www.plugshare.com/location/1257592" target="_blank" rel="noopener">Bangchak Thoen source</a>
+      <a href="https://www.plugshare.com/location/1183028" target="_blank" rel="noopener">Bangchak Phayuha Khiri source</a>
+      <a href="https://www.plugshare.com/location/1274844" target="_blank" rel="noopener">Bangchak Khao Khiao source</a>
+      <a href="https://www.plugshare.com/location/573147" target="_blank" rel="noopener">PTT Thoen backup source</a>
+      <a href="https://www.plugshare.com/location/752403" target="_blank" rel="noopener">PTT Ko Kha backup source</a>
+      <a href="https://www.plugshare.com/location/481308" target="_blank" rel="noopener">PTT Hang Chat backup source</a>
+    </div>
+    <p style="margin-top:12px">Prepared for the 4 December 2026 trip · Keep this page available offline after saving the file.</p>
+  </footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function update(){
+ const c=Number($('cons').value), ds=[Number($('d1').value),Number($('d2').value),Number($('d3').value)];
+ $('consOut').textContent=c.toFixed(1);
+ const starts=[100,80,80]; let vals=[];
+ ds.forEach((d,i)=>{let v=starts[i]-(d*c/100/58.2*100); vals.push(v); const n=i+1; const safe=Number.isFinite(v)&&d>0; const shown=safe?Math.round(v*10)/10:NaN;
+  $('s'+n).textContent=safe?shown.toFixed(1)+'%':'—';
+  $('detail'+n).textContent=safe?`${d.toFixed(1)} km · ${starts[i]}% → ${shown.toFixed(1)}%`:'กรอกระยะทางให้ถูกต้อง';
+  $('b'+n).style.width=(safe?Math.max(0,Math.min(100,shown)):0)+'%';
+  $('b'+n).style.background=!safe||shown<25?'var(--red)':shown<30?'var(--amber)':'var(--green)';
+  $('t'+n).className='status '+(!safe||shown<25?'bad':shown<30?'warntext':'ok');
+  $('t'+n).textContent=!safe?'กรุณาตรวจสอบระยะทาง':shown<25?'ต่ำกว่า Reserve 25% · ควรใช้สถานีสำรองหรือปรับแผน':shown<30?'ผ่านขั้นต่ำ แต่ buffer ค่อนข้างน้อย':'ผ่าน Reserve 25%';
+ });
+ const failed=vals.some(v=>!Number.isFinite(v)||v<25); const low=vals.some(v=>v>=25&&v<30);
+ const box=$('overall'); box.className='notice'+(failed?' danger':low?' warn':'');
+ box.textContent=failed?'แผนจำลองมีอย่างน้อยหนึ่งช่วงที่ต่ำกว่า 25% — ใช้สถานีสำรองก่อนถึงจุดหลัก หรือปรับระยะทาง / consumption ใหม่':low?'แผนผ่าน 25% แต่มีช่วงที่เหลือ buffer ต่ำ ควรตรวจ SOC จริงระหว่างทางและเตรียมสถานีสำรอง':'แผนจำลองทุกช่วงอยู่เหนือ Reserve 25% ตามค่าที่กรอก';
+}
+['cons','d1','d2','d3'].forEach(id=>$(id).addEventListener('input',update)); update();
+</script>
+</body>
+</html>
